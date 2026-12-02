@@ -32,6 +32,9 @@ const users = [
 // const users = testdata.users
 // const users = testdata.users
 
+
+// the code will be updated to feature branch 
+
 for (const data of users){
 
 test(`json validation ${data.username}`,async({page})=>{
