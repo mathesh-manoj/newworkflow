@@ -1,5 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
-
+import { defineBddConfig } from 'playwright-bdd';
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -7,12 +7,16 @@ import { defineConfig, devices } from '@playwright/test';
 // import dotenv from 'dotenv';
 // import path from 'path';
 // dotenv.config({ path: path.resolve(__dirname, '.env') });
+const testDir = defineBddConfig({
+    features: 'features/**/*.feature',
+    steps: 'features/steps/**/*.ts',
+});
 
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  testDir: './tests',
+  testDir: testDir,
 
   // timeout:5000,
 
