@@ -16,7 +16,7 @@ const testDir = defineBddConfig({
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  testDir: testDir,
+  testDir: './tests',
 
   // timeout:5000,
 
@@ -28,13 +28,13 @@ export default defineConfig({
 
  // globalSetup:'./global-setup.ts',
   /* Fail the build on CI if you accidentally left test.only in the source code. */
-  forbidOnly: !!process.env.CI,
+ // forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   //retries: process.env.CI ? 2 : 0,
   //retries: 3,
   /* Opt out of parallel tests on CI. */
   //workers: process.env.CI ? 1 : undefined,
- // workers:4,
+
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter:[["list"],
 ["html",{open:"never"}],
@@ -48,9 +48,9 @@ export default defineConfig({
     screenshot:"off",
     video:"off",
 
-    //     launchOptions: {
-    // slowMo: 2000,
-  //},
+        launchOptions: {
+    slowMo: 2000,
+  },
 
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */

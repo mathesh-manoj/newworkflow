@@ -15,6 +15,7 @@
     "playwright-bdd": "^9.2.1"
   },
   "dependencies": {
+    "axios": "^1.22.0",
     "express": "^5.3.0",
     "nodemailer": "^10.6.2",
     "xlsx": "^0.18.5"
