@@ -1,11 +1,8 @@
 import test, { request } from "@playwright/test";
 
-
-
 test("get the data drom api ", async({request})=>{
 
 const response = await request.post("http://localhost:3000/api/students/",{
-
 
 headers:{
     'Content-Type':'application/json',
@@ -18,10 +15,8 @@ data:{
         "age": 29,
         "department": "Automation testing",
         "email": "Pondicherry@university.edu"
-     
-
+    
 }
-
 
 })
 

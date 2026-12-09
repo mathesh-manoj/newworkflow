@@ -16,13 +16,13 @@ const testDir = defineBddConfig({
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  testDir: './tests',
+  testDir: testDir,
 
   // timeout:5000,
 
-  // expect:{
-  //   timeout:3000,
-  // },
+  expect:{
+    timeout:2000,
+  },
   /* Run tests in files in parallel */
   fullyParallel: true,
 

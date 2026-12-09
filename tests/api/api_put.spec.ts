@@ -4,7 +4,7 @@ import test, { expect } from "@playwright/test";
 
 test("update student through API", async ({ request }) => {
 
-const response = await request.put("http://localhost:3000/api/students/6affd64ee48ddc4b4afbda34",{
+const response = await request.put("http://localhost:3000/api/students/6acf4bffad15de433f74101f",{
 
 
 headers:{
@@ -13,11 +13,11 @@ headers:{
 },
 data:{
 
-        "name": "Manojkumar",
-        "rollNumber": "AT01234",
-        "age": 29,
+        "name": "Robert",
+        "rollNumber": "Ma110234",
+        "age": 30,
         "department": "Playwright-Automation",
-        "email": "AnnaUniversity@gmail.com"
+        "email": "pondyUniversity@gmail.com"
 
 }
 

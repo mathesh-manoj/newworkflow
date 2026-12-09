@@ -1,7 +1,5 @@
 import {test,expect } from '@playwright/test'
 
-
-
 test("Network Mocking",async({page})=>{
 
 await page.route("http://localhost:3000/api/students",async(route)=>{

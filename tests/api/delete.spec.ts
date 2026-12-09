@@ -4,7 +4,7 @@ import test, { expect } from "@playwright/test";
 
 test("update student through API", async ({ request }) => {
 
-const response = await request.delete("http://localhost:3000/api/students/6affd64ee48ddc4b4afbda34",{
+const response = await request.delete("http://localhost:3000/api/students/6acf4bffad15de433f74101f",{
 
 
 headers:{
